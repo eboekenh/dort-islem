@@ -29,7 +29,7 @@ Sources: [Turkey](https://www.uni-due.de/imperia/md/content/prodaz/s-r-tuerkei.p
 
 ## Status
 
-First version. **Teachers have not checked the explanations yet.** The German content is reviewed by me, the Turkish content by a maths teacher in Turkey. After that, a small test with learners follows. The product brief is in [docs/PRODUCT.md](docs/PRODUCT.md).
+First version. **Teachers have not checked the explanations yet.** Next, I review the German content and a maths teacher in Turkey reviews the Turkish content. After that, a small test with learners follows. The product brief is in [docs/PRODUCT.md](docs/PRODUCT.md).
 
 ## Privacy
 
