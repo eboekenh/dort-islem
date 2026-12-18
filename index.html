@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Dört İşlem Dedektifi</title>
+<meta name="description" content="Toplama, çıkarma, çarpma ve bölme: Türkiye, Almanya ve İngiltere'deki yazılışıyla adım adım. Türkçe, Deutsch, English.">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='8' fill='%23173b6c'/%3E%3Ccircle cx='14' cy='14' r='7' fill='none' stroke='%23ffc83d' stroke-width='3'/%3E%3Cpath d='M19 19l7 7' stroke='%23ffc83d' stroke-width='4' stroke-linecap='round'/%3E%3C/svg%3E">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header>
+  <div class="wrap top">
+    <h1 data-t="title"></h1>
+    <div class="set">
+      <label><span data-t="lang"></span><select id="lang"><option value="tr">Türkçe</option><option value="de">Deutsch</option><option value="en">English</option></select></label>
+      <label><span data-t="method"></span><select id="method"></select></label>
+    </div>
+  </div>
+</header>
+<main class="wrap">
+  <p class="lead" data-t="lead"></p>
+  <div class="ops" id="ops"></div>
+  <nav class="tabs" id="tabs"></nav>
+  <section id="view"></section>
+</main>
+<footer class="wrap"><p><span data-t="table"></span> <a href="https://einmaleinsde.netlify.app/" target="_blank" rel="noopener" data-t="tableLink"></a></p><p data-t="privacy"></p><p data-t="draft"></p></footer>
+<script type="module" src="js/app.js"></script>
+</body>
+</html>
