@@ -2,7 +2,7 @@
 
 A maths app for children that explains addition, subtraction, multiplication and division step by step, **the way they are written in Turkey, Germany or England**.
 
-**Live demo:** https://dort-islem.netlify.app/
+**Live demo:** https://rechen-detektive.netlify.app/
 
 ## Why
 
